@@ -1,4 +1,4 @@
-const BACKEND = process.env.BACKEND_URL || "http://127.0.0.1:8000";
+const BACKEND = "https://llm-cost-prediction-and-optimization.onrender.com";
 module.exports = {
   reactStrictMode: true,
   async rewrites() {
