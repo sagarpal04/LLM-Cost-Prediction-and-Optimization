@@ -1,0 +1,5 @@
+strategy,saving_usd,pct_of_spend,calls_affected,action
+Cache repeats,0.624269,27.404656,1147,Serve exact-match repeats from a cache (Redis)
+Route to cheaper model,0.19471,8.547547,1447,Send quality-approved task types to the cheaper model
+Fix failed retries,0.090922,3.991375,178,Fix timeouts and add backoff so failed calls stop billing input tokens
+Cap output,0.014153,0.621285,131,Set max output tokens for approved short-answer tasks
